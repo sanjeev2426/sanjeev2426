@@ -1,8 +1,8 @@
 # Sanjeev
 
-M.Sc. Electronic Science, Kurukshetra University · incoming PhD student, IIT Roorkee (January 2027)
+Researcher in low-power VLSI
 
-My interest is low-power VLSI across the stack: device behaviour, memory circuits,
+My work spans device behaviour, memory circuits,
 digital design and verification, and circuit models for simulation. Every project
 below is my own work, verified with open-source tools, and documented with the
 checks it passes.
