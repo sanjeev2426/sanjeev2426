@@ -1,4 +1,4 @@
-# Sanjeev
+Sanjeev
 
 Researcher in low-power VLSI
 
